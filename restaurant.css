@@ -1,0 +1,434 @@
+/* ═══════════════════════════════════════════════
+   Dar Maghreb — Restaurant Stylesheet
+   Fonts: Playfair Display + Nunito Sans
+   Palette: terracotta, saffron, deep umber, sand
+═══════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito+Sans:wght@300;400;600&display=swap');
+
+:root {
+  --terracotta: #c45c2e;
+  --terracotta-light: #e07a4f;
+  --saffron: #e8a020;
+  --saffron-light: #f5cc7a;
+  --sand: #f5ede0;
+  --sand-dark: #e8d9c4;
+  --umber: #2c1a0e;
+  --umber2: #3d2512;
+  --umber3: #52341c;
+  --text-body: #4a2e18;
+  --text-muted: #9a7458;
+  --white: #fdfaf6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--sand);
+  color: var(--text-body);
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ── Utilities ── */
+.eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 600;
+}
+.divider {
+  width: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--terracotta), var(--saffron));
+  margin: 1rem auto;
+}
+.divider-left { margin-left: 0; }
+
+.section-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--umber);
+}
+.section-title em {
+  font-style: italic;
+  color: var(--terracotta);
+}
+
+/* ── Scroll Reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ══════════════
+   NAVBAR
+══════════════ */
+.restaurant-nav {
+  background: var(--umber);
+  border-bottom: 2px solid var(--terracotta);
+  padding: 0.85rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.restaurant-nav .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--saffron) !important;
+  letter-spacing: 0.04em;
+}
+.restaurant-nav .navbar-brand span {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--sand-dark);
+  font-family: 'Nunito Sans', sans-serif;
+  font-weight: 300;
+  margin-top: -4px;
+}
+.restaurant-nav .nav-link {
+  color: var(--sand-dark) !important;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem !important;
+  transition: color 0.25s;
+}
+.restaurant-nav .nav-link:hover { color: var(--saffron) !important; }
+.restaurant-nav .navbar-toggler { border-color: var(--terracotta); }
+.restaurant-nav .navbar-toggler-icon { filter: invert(1); }
+
+/* ══════════════
+   HERO
+══════════════ */
+.restaurant-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background: url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1800&auto=format&fit=crop') center/cover no-repeat;
+}
+.restaurant-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(44,26,14,0.72) 0%,
+    rgba(44,26,14,0.45) 50%,
+    rgba(44,26,14,0.85) 100%
+  );
+}
+.restaurant-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  animation: heroIn 1.4s ease both;
+}
+@keyframes heroIn {
+  from { opacity: 0; transform: translateY(36px); }
+  to   { opacity: 1; transform: none; }
+}
+.restaurant-hero h1 {
+  font-size: clamp(3rem, 9vw, 8rem);
+  font-weight: 700;
+  line-height: 1.0;
+  color: var(--white);
+  letter-spacing: 0.02em;
+}
+.restaurant-hero h1 em {
+  display: block;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--saffron-light);
+  font-size: 0.65em;
+}
+.restaurant-hero .hero-sub {
+  font-size: 0.85rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(245,237,224,0.75);
+  margin-top: 1.2rem;
+}
+.hero-flags {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(245,237,224,0.6);
+}
+.hero-flags span::before { content: '·'; margin-right: 0.6rem; }
+.hero-flags span:first-child::before { content: ''; margin: 0; }
+
+/* ── Buttons ── */
+.btn-terra {
+  background: transparent;
+  border: 1.5px solid var(--terracotta);
+  color: var(--terracotta);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.85rem 2.2rem;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-terra:hover {
+  background: var(--terracotta);
+  color: var(--white);
+}
+.btn-terra-fill {
+  background: var(--terracotta);
+  border: 1.5px solid var(--terracotta);
+  color: var(--white);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.85rem 2.2rem;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-terra-fill:hover {
+  background: transparent;
+  color: var(--terracotta);
+}
+
+/* ══════════════
+   MENU SECTION
+══════════════ */
+.restaurant-menu {
+  background: var(--white);
+  padding: 6rem 0;
+}
+.menu-card {
+  background: var(--sand);
+  border: none;
+  border-bottom: 3px solid transparent;
+  overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.menu-card:hover {
+  transform: translateY(-7px);
+  border-bottom-color: var(--terracotta);
+  box-shadow: 0 18px 40px rgba(196,92,46,0.12);
+}
+.menu-card .img-wrap {
+  overflow: hidden;
+  height: 230px;
+}
+.menu-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease, filter 0.45s ease;
+  filter: brightness(0.9) saturate(1.1);
+}
+.menu-card:hover img {
+  transform: scale(1.06);
+  filter: brightness(1) saturate(1.2);
+}
+.menu-card-body { padding: 1.6rem 1.4rem; }
+.menu-card-body h4 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--umber);
+  margin-bottom: 0.3rem;
+}
+.menu-card-body .origin {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 0.6rem;
+}
+.menu-card-body p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+.menu-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--saffron);
+  margin-top: 1rem;
+}
+
+/* ── Spice bar decoration ── */
+.spice-strip {
+  display: flex;
+  height: 6px;
+  border-radius: 0;
+}
+.spice-strip span {
+  flex: 1;
+}
+
+/* ══════════════
+   ABOUT US
+══════════════ */
+.restaurant-about {
+  background: var(--sand);
+  padding: 6rem 0;
+}
+.restaurant-about .about-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  filter: saturate(1.1) brightness(0.95);
+}
+.about-text h2 { color: var(--umber); }
+.about-text p {
+  color: var(--text-muted);
+  line-height: 1.95;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
+}
+.terra-line {
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--terracotta), var(--saffron));
+  margin-bottom: 1.5rem;
+}
+.country-tags {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+.country-tag {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--terracotta);
+  color: var(--terracotta);
+  font-weight: 600;
+}
+
+/* ══════════════
+   CONTACT
+══════════════ */
+.restaurant-contact {
+  background: var(--umber2);
+  padding: 6rem 0;
+}
+.restaurant-contact .section-title { color: var(--sand); }
+.restaurant-contact .eyebrow { color: var(--saffron); }
+.restaurant-contact p { color: var(--text-muted); }
+
+.form-label-r {
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+.form-input-r {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(232,160,32,0.3);
+  border-radius: 0;
+  color: var(--sand);
+  padding: 0.75rem 0;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 0.9rem;
+  width: 100%;
+  transition: border-color 0.3s;
+  outline: none;
+}
+.form-input-r::placeholder { color: rgba(154,116,88,0.6); }
+.form-input-r:focus { border-bottom-color: var(--saffron); }
+
+/* ══════════════
+   FOOTER
+══════════════ */
+.restaurant-footer {
+  background: var(--umber);
+  border-top: 2px solid var(--terracotta);
+  padding: 3rem 0 2rem;
+}
+.footer-brand-r {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  color: var(--saffron);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+.footer-tagline-r {
+  font-size: 0.68rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.social-icon-r {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px; height: 38px;
+  border: 1px solid rgba(232,160,32,0.3);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0 0.25rem;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.social-icon-r:hover {
+  border-color: var(--saffron);
+  color: var(--saffron);
+}
+.copyright-r {
+  font-size: 0.73rem;
+  letter-spacing: 0.1em;
+  color: rgba(154,116,88,0.5);
+}
+
+/* ══════════════
+   GEOMETRIC ORNAMENT
+══════════════ */
+.zellige-divider {
+  text-align: center;
+  font-size: 1.4rem;
+  color: var(--terracotta);
+  letter-spacing: 0.6em;
+  margin: 0.5rem 0;
+  opacity: 0.5;
+}
+
+/* ══════════════
+   RESPONSIVE
+══════════════ */
+@media (max-width: 768px) {
+  .restaurant-about .about-img { height: 280px; margin-bottom: 2rem; }
+  .hero-flags { flex-wrap: wrap; justify-content: center; }
+}

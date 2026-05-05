@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dar Maghreb — Authentic North African Cuisine</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="restaurant.css"/>
+</head>
+<body>
+
+  <!-- ════════════════════════
+       1. NAVBAR
+  ════════════════════════ -->
+  <nav class="restaurant-nav navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        Dar Maghreb
+        <span>Tunisia · Algeria · Morocco</span>
+      </a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#restNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="restNav">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════
+       2. HERO
+  ════════════════════════ -->
+  <section class="restaurant-hero" id="hero">
+    <div class="hero-content px-3">
+      <p class="eyebrow mb-3">Authentic Maghreb Cuisine</p>
+      <h1>
+        Flavours of the
+        <em>Maghreb</em>
+      </h1>
+      <p class="hero-sub">Where spice, tradition &amp; fire meet at the table</p>
+      <div class="hero-flags">
+        <span>Tunisia</span>
+        <span>Algeria</span>
+        <span>Morocco</span>
+      </div>
+      <div class="mt-5 d-flex flex-wrap justify-content-center gap-3">
+        <a href="#menu" class="btn-terra">Explore Menu</a>
+        <a href="#contact" class="btn-terra-fill">Reserve a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       3. MENU SECTION
+  ════════════════════════ -->
+  <section class="restaurant-menu" id="menu">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <p class="eyebrow">Our Selection</p>
+        <div class="divider"></div>
+        <h2 class="section-title">A <em>Feast</em> Across Three Nations</h2>
+        <p class="mt-3" style="color:var(--text-muted);max-width:540px;margin:1rem auto 0;font-size:0.9rem;line-height:1.8;">
+          From Tunisian harissa heat to Algerian slow-cooked stews and Moroccan fragrant tagines — every dish is a voyage.
+        </p>
+      </div>
+
+      <!-- Spice strip decoration -->
+      <div class="spice-strip mb-5 reveal">
+        <span style="background:#c45c2e;"></span>
+        <span style="background:#d96835;"></span>
+        <span style="background:#e8a020;"></span>
+        <span style="background:#f5cc7a;"></span>
+        <span style="background:#e8a020;"></span>
+        <span style="background:#d96835;"></span>
+        <span style="background:#c45c2e;"></span>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Item 1: Couscous Royal (Algeria) -->
+        <div class="col-md-4 reveal">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&auto=format&fit=crop" alt="Couscous Royal"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Algeria</p>
+              <h4>Couscous Royal</h4>
+              <p>Hand-rolled semolina steamed over a seven-vegetable broth, crowned with lamb merguez, chicken and a rich harissa-infused bouillon.</p>
+              <div class="menu-price">€22</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2: Lamb Tagine (Morocco) -->
+        <div class="col-md-4 reveal" style="transition-delay:0.15s">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&auto=format&fit=crop" alt="Lamb Tagine"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Morocco</p>
+              <h4>Lamb Tagine</h4>
+              <p>Slow-cooked lamb shoulder with preserved lemons, green olives, ras el hanout and saffron, served with msemen flatbread.</p>
+              <div class="menu-price">€26</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3: Brik à l'Oeuf (Tunisia) -->
+        <div class="col-md-4 reveal" style="transition-delay:0.3s">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&auto=format&fit=crop" alt="Brik à l'Oeuf"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Tunisia</p>
+              <h4>Brik à l'Oeuf</h4>
+              <p>Crispy malsouka pastry filled with tuna, capers, parsley and a runny egg — the iconic Tunisian street starter, served with a harissa dip.</p>
+              <div class="menu-price">€12</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4: Chorba Frik (Algeria) -->
+        <div class="col-md-4 reveal" style="transition-delay:0.1s">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?w=600&auto=format&fit=crop" alt="Chorba Frik"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Algeria</p>
+              <h4>Chorba Frik</h4>
+              <p>Velvety lamb and cracked wheat soup scented with coriander, tomato and celery — the soul-warming soup of Algerian grandmothers.</p>
+              <div class="menu-price">€10</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5: Pastilla (Morocco) -->
+        <div class="col-md-4 reveal" style="transition-delay:0.25s">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&auto=format&fit=crop" alt="Pastilla"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Morocco</p>
+              <h4>Chicken Pastilla</h4>
+              <p>Flaky warqa pastry layered with spiced chicken, almonds, eggs and a whisper of cinnamon — Morocco's sweet-savory crown jewel.</p>
+              <div class="menu-price">€18</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6: Makroudh (Tunisia/Algeria) -->
+        <div class="col-md-4 reveal" style="transition-delay:0.4s">
+          <div class="menu-card h-100">
+            <div class="img-wrap">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop" alt="Makroudh"/>
+            </div>
+            <div class="menu-card-body">
+              <p class="origin"><i class="bi bi-geo-alt-fill me-1"></i>Tunisia · Algeria</p>
+              <h4>Makroudh &amp; Mint Tea</h4>
+              <p>Semolina pastries filled with date paste and soaked in orange blossom honey, paired with a glass of Maghrebi mint tea.</p>
+              <div class="menu-price">€9</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       4. ABOUT US
+  ════════════════════════ -->
+  <section class="restaurant-about" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6 reveal">
+          <img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop"
+            alt="Restaurant interior"
+            class="about-img img-fluid"
+          />
+        </div>
+
+        <div class="col-lg-6 reveal" style="transition-delay:0.2s">
+          <p class="eyebrow">Our Story</p>
+          <div class="terra-line mt-2"></div>
+          <h2 class="section-title mb-3">Three Countries, <em>One Table</em></h2>
+
+          <p>Dar Maghreb was born from a simple belief: that the cuisines of Tunisia, Algeria and Morocco — though distinct — share a common soul. Spice, warmth, generosity and centuries of trade-route history converge on every plate we serve.</p>
+
+          <p>Our head chef, Fatima Benali, grew up between Tunis and Tlemcen before training in Marrakech's finest riads. She brings an uncompromising respect for tradition alongside a bold, modern sensibility to everything that leaves our kitchen.</p>
+
+          <p>We source our spices — cumin, coriander, caraway, paprika — directly from cooperatives in the Medina of Sfax, the markets of Ghardaïa and the souks of Fès. Our harissa is made in-house. Our couscous is hand-rolled daily.</p>
+
+          <div class="country-tags">
+            <span class="country-tag">🇹🇳 Tunisian</span>
+            <span class="country-tag">🇩🇿 Algerian</span>
+            <span class="country-tag">🇲🇦 Moroccan</span>
+          </div>
+
+          <div class="mt-4">
+            <a href="#contact" class="btn-terra-fill">Reserve Your Evening</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       5. CONTACT
+  ════════════════════════ -->
+  <section class="restaurant-contact" id="contact">
+    <div class="container">
+
+      <div class="row justify-content-center">
+        <div class="col-lg-6 text-center reveal">
+          <p class="eyebrow">Reservations</p>
+          <div class="divider"></div>
+          <h2 class="section-title" style="color:var(--sand);">Book Your <em>Table</em></h2>
+          <p class="mt-3 mb-5" style="font-size:0.9rem;line-height:1.8;">
+            We're open Tuesday through Sunday from 7 PM. For private events, group dinners or chef's-table requests, please mention it below.
+          </p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-5 reveal">
+          <div class="mb-4">
+            <label class="form-label-r">Full Name</label>
+            <input type="text" class="form-input-r" placeholder="Your name"/>
+          </div>
+          <div class="mb-4">
+            <label class="form-label-r">Email Address</label>
+            <input type="email" class="form-input-r" placeholder="your@email.com"/>
+          </div>
+          <div class="mb-4">
+            <label class="form-label-r">Message</label>
+            <textarea class="form-input-r" rows="4" placeholder="Date, number of guests, dietary requirements…" style="resize:vertical;"></textarea>
+          </div>
+          <div class="text-center mt-4">
+            <button class="btn-terra-fill px-5 py-3" type="button">Send Reservation</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       6. FOOTER
+  ════════════════════════ -->
+  <footer class="restaurant-footer">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+          <div class="footer-brand-r">Dar Maghreb</div>
+          <div class="footer-tagline-r mt-1">Authentic North African Cuisine · Est. 2018</div>
+        </div>
+
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <a href="#" class="social-icon-r"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon-r"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon-r"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="social-icon-r"><i class="bi bi-tiktok"></i></a>
+        </div>
+
+        <div class="col-md-4 text-center text-md-end">
+          <p class="copyright-r mb-0">© 2026 Dar Maghreb. All rights reserved.</p>
+        </div>
+
+      </div>
+      <div class="zellige-divider mt-4">✦ ✦ ✦</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumière Voyages — Luxury Travel Agency</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="agency.css"/>
+</head>
+<body>
+
+  <!-- ════════════════════════
+       1. NAVBAR
+  ════════════════════════ -->
+  <nav class="agency-nav navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">
+        Lumière Voyages
+        <small>Curated Luxury Travel</small>
+      </a>
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#agencyNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="agencyNav">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════
+       2. HERO
+  ════════════════════════ -->
+  <section class="agency-hero" id="hero">
+    <div class="hero-content px-3">
+      <p class="eyebrow mb-3">Luxury Travel · Worldwide</p>
+      <h1>
+        Journey <em>Beyond</em><br>the Horizon
+      </h1>
+      <p class="hero-sub mt-3">Bespoke itineraries crafted for the curious soul</p>
+      <div class="mt-5 d-flex flex-wrap justify-content-center gap-3">
+        <a href="#destinations" class="btn-voyage">Explore Destinations</a>
+        <a href="#contact" class="btn-voyage-fill">Plan My Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       3. DESTINATIONS
+  ════════════════════════ -->
+  <section class="agency-destinations" id="destinations">
+    <div class="container">
+
+      <div class="text-center mb-5 reveal">
+        <p class="eyebrow">Where to Go</p>
+        <div class="divider"></div>
+        <h2 class="section-title">Curated <em>Destinations</em></h2>
+        <p class="mt-3" style="color:var(--slate);max-width:520px;margin:1rem auto 0;font-size:0.9rem;line-height:1.8;">
+          From ancient temples to untouched coastlines — we bring you the world's most extraordinary places.
+        </p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Destination 1: Kyoto -->
+        <div class="col-md-4 reveal">
+          <div class="dest-card card h-100">
+            <div class="img-overflow">
+              <img
+                src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Kyoto, Japan"
+              />
+            </div>
+            <div class="card-body">
+              <p class="card-badge"><i class="bi bi-geo-alt me-1"></i>Asia · 10 days</p>
+              <h5 class="card-title">Kyoto, Japan</h5>
+              <p class="card-text">Lose yourself among vermilion torii gates, bamboo groves and tea ceremony traditions that have endured for centuries.</p>
+              <a href="#contact" class="btn-voyage">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination 2: Santorini -->
+        <div class="col-md-4 reveal" style="transition-delay:0.15s">
+          <div class="dest-card card h-100">
+            <div class="img-overflow">
+              <img
+                src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Santorini, Greece"
+              />
+            </div>
+            <div class="card-body">
+              <p class="card-badge"><i class="bi bi-geo-alt me-1"></i>Europe · 8 days</p>
+              <h5 class="card-title">Santorini, Greece</h5>
+              <p class="card-text">Azure domes, volcanic caldera sunsets and the whispering Aegean breeze — an island that feels like an eternal dream.</p>
+              <a href="#contact" class="btn-voyage">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Destination 3: Patagonia -->
+        <div class="col-md-4 reveal" style="transition-delay:0.3s">
+          <div class="dest-card card h-100">
+            <div class="img-overflow">
+              <img
+                src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&auto=format&fit=crop"
+                class="card-img-top"
+                alt="Patagonia"
+              />
+            </div>
+            <div class="card-body">
+              <p class="card-badge"><i class="bi bi-geo-alt me-1"></i>South America · 12 days</p>
+              <h5 class="card-title">Patagonia, Argentina</h5>
+              <p class="card-text">Vast glaciers, jagged peaks and skies that stretch to infinity — the last wild frontier at the edge of the world.</p>
+              <a href="#contact" class="btn-voyage">Learn More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       4. TOURS / ACCORDION
+  ════════════════════════ -->
+  <section class="agency-tours" id="tours">
+    <div class="container">
+
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center reveal">
+          <p class="eyebrow">Tour Packages</p>
+          <div class="divider"></div>
+          <h2 class="section-title">Our <em>Signature</em> Tours</h2>
+          <p class="mt-3 mb-5" style="color:var(--slate);font-size:0.9rem;line-height:1.85;">
+            Every itinerary is designed by our travel experts to balance iconic landmarks with off-the-beaten-path experiences.
+          </p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <div class="accordion" id="toursAccordion">
+
+            <!-- Tour 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#tour1">
+                  Imperial Japan — 14 Days
+                </button>
+              </h2>
+              <div id="tour1" class="accordion-collapse collapse show" data-bs-parent="#toursAccordion">
+                <div class="accordion-body">
+                  <p>From Tokyo's neon-lit streets to the serene moss gardens of Kanazawa, this journey weaves together Japan's imperial past and vibrant present. Includes bullet-train passes, private temple access at dawn, and a traditional ryokan night in Hakone with views of Mount Fuji.</p>
+                  <div class="tour-meta">
+                    <span><i class="bi bi-calendar3"></i>14 Nights</span>
+                    <span><i class="bi bi-people"></i>Max 8 guests</span>
+                    <span><i class="bi bi-currency-euro"></i>From €4,200 pp</span>
+                    <span><i class="bi bi-star-fill"></i>5-star hotels</span>
+                  </div>
+                  <a href="#contact" class="view-details">View Details →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tour 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#tour2">
+                  Greek Island Odyssey — 10 Days
+                </button>
+              </h2>
+              <div id="tour2" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+                <div class="accordion-body">
+                  <p>Sail from Athens to Mykonos, Paros and Santorini aboard a private catamaran. Discover hidden coves only accessible by sea, dine at waterfront tavernas, and watch the sun melt into the Aegean from your private deck each evening.</p>
+                  <div class="tour-meta">
+                    <span><i class="bi bi-calendar3"></i>10 Nights</span>
+                    <span><i class="bi bi-people"></i>Max 10 guests</span>
+                    <span><i class="bi bi-currency-euro"></i>From €3,600 pp</span>
+                    <span><i class="bi bi-water"></i>Private sailing</span>
+                  </div>
+                  <a href="#contact" class="view-details">View Details →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tour 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#tour3">
+                  Patagonia Wilderness — 12 Days
+                </button>
+              </h2>
+              <div id="tour3" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+                <div class="accordion-body">
+                  <p>Trek among the granite towers of Torres del Paine, kayak alongside Perito Moreno glacier and sleep under skies unpolluted by light. A raw, exhilarating expedition through one of Earth's last true wildernesses.</p>
+                  <div class="tour-meta">
+                    <span><i class="bi bi-calendar3"></i>12 Nights</span>
+                    <span><i class="bi bi-people"></i>Max 8 guests</span>
+                    <span><i class="bi bi-currency-euro"></i>From €5,100 pp</span>
+                    <span><i class="bi bi-tree"></i>Eco-lodges</span>
+                  </div>
+                  <a href="#contact" class="view-details">View Details →</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tour 4 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#tour4">
+                  Moroccan Medinas &amp; Sahara — 9 Days
+                </button>
+              </h2>
+              <div id="tour4" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+                <div class="accordion-body">
+                  <p>Navigate the labyrinthine medinas of Fès and Marrakech, ride by camelback to the dunes of Erg Chebbi and spend a night under a canopy of Saharan stars in a luxury desert camp. A sensory odyssey you will carry forever.</p>
+                  <div class="tour-meta">
+                    <span><i class="bi bi-calendar3"></i>9 Nights</span>
+                    <span><i class="bi bi-people"></i>Max 12 guests</span>
+                    <span><i class="bi bi-currency-euro"></i>From €2,800 pp</span>
+                    <span><i class="bi bi-moon-stars"></i>Desert camp</span>
+                  </div>
+                  <a href="#contact" class="view-details">View Details →</a>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /accordion -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       5. CONTACT FORM
+  ════════════════════════ -->
+  <section class="agency-contact" id="contact">
+    <div class="container">
+
+      <div class="row justify-content-center">
+        <div class="col-lg-6 text-center reveal">
+          <p class="eyebrow">Get in Touch</p>
+          <div class="divider"></div>
+          <h2 class="section-title">Plan Your <em>Journey</em></h2>
+          <p class="mt-3 mb-5" style="color:var(--slate);font-size:0.9rem;line-height:1.85;">
+            Tell us about your dream destination and we'll craft a bespoke itinerary tailored to your desires and pace.
+          </p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-6 reveal">
+          <div class="row g-4">
+
+            <div class="col-md-6">
+              <label class="form-label-v">Full Name</label>
+              <input type="text" class="form-input-v" placeholder="Your name"/>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label-v">Email Address</label>
+              <input type="email" class="form-input-v" placeholder="your@email.com"/>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label-v">Destination of Interest</label>
+              <input type="text" class="form-input-v" placeholder="e.g., Japan, Greece, Patagonia…"/>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label-v">Your Message</label>
+              <textarea class="form-input-v" rows="4" placeholder="Travel dates, group size, preferences, budget…" style="resize:vertical;"></textarea>
+            </div>
+
+            <div class="col-12 text-center mt-2">
+              <button class="btn-voyage-fill px-5 py-3" type="button">Send Enquiry</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════
+       6. FOOTER
+  ════════════════════════ -->
+  <footer class="agency-footer">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+          <div class="footer-brand-v">Lumière Voyages</div>
+          <div class="footer-tagline-v mt-1">Luxury Travel · Est. 2003</div>
+        </div>
+
+        <div class="col-md-4 text-center mb-4 mb-md-0">
+          <a href="#" class="social-icon-v"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-icon-v"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="social-icon-v"><i class="bi bi-pinterest"></i></a>
+          <a href="#" class="social-icon-v"><i class="bi bi-youtube"></i></a>
+        </div>
+
+        <div class="col-md-4 text-center text-md-end">
+          <p class="copyright-v mb-0">© 2026 Lumière Voyages. All rights reserved.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>

@@ -1,0 +1,415 @@
+/* ═══════════════════════════════════════════════
+   Lumière Voyages — Travel Agency Stylesheet
+   Fonts: Cormorant Garamond + Jost
+   Palette: midnight navy, champagne gold, slate
+═══════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap');
+
+:root {
+  --navy: #0a0f1e;
+  --navy2: #111827;
+  --navy3: #1a2236;
+  --gold: #c9a96e;
+  --gold-light: #e8d5a8;
+  --gold-dim: rgba(201,169,110,0.15);
+  --champagne: #f5f0e4;
+  --slate: #8896a8;
+  --slate-dim: rgba(136,150,168,0.5);
+  --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--navy);
+  color: var(--champagne);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* ── Utilities ── */
+.eyebrow {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-family: 'Jost', sans-serif;
+  font-weight: 500;
+}
+.divider {
+  width: 50px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1.1rem auto;
+}
+.section-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 300;
+  line-height: 1.15;
+  color: var(--champagne);
+}
+.section-title em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+/* ── Scroll Reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ══════════════
+   NAVBAR
+══════════════ */
+.agency-nav {
+  background: rgba(10,15,30,0.97);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(201,169,110,0.2);
+  padding: 0.9rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.agency-nav .navbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--gold) !important;
+  letter-spacing: 0.06em;
+  line-height: 1;
+}
+.agency-nav .navbar-brand small {
+  display: block;
+  font-size: 0.55rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--slate);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  margin-top: 2px;
+}
+.agency-nav .nav-link {
+  color: var(--champagne) !important;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem !important;
+  transition: color 0.25s;
+}
+.agency-nav .nav-link:hover { color: var(--gold) !important; }
+.agency-nav .navbar-toggler { border-color: var(--gold); }
+.agency-nav .navbar-toggler-icon { filter: invert(1); }
+
+/* ══════════════
+   HERO
+══════════════ */
+.agency-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  background: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&auto=format&fit=crop') center/cover no-repeat;
+}
+.agency-hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10,15,30,0.6) 0%,
+    rgba(10,15,30,0.35) 50%,
+    rgba(10,15,30,0.88) 100%
+  );
+}
+.agency-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  animation: heroIn 1.5s ease both;
+}
+@keyframes heroIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: none; }
+}
+.agency-hero h1 {
+  font-size: clamp(3rem, 9vw, 8rem);
+  font-weight: 300;
+  line-height: 1.0;
+  color: var(--white);
+  letter-spacing: 0.02em;
+}
+.agency-hero h1 em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+.agency-hero .hero-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: rgba(255,255,255,0.8);
+  margin-top: 0.6rem;
+}
+
+/* ── Buttons ── */
+.btn-voyage {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.73rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0.9rem 2.2rem;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-voyage:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+.btn-voyage-fill {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  color: var(--navy);
+  font-family: 'Jost', sans-serif;
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 0.9rem 2.2rem;
+  border-radius: 0;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-voyage-fill:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+/* ══════════════
+   DESTINATIONS
+══════════════ */
+.agency-destinations {
+  background: var(--navy2);
+  padding: 6rem 0;
+}
+.dest-card {
+  background: var(--navy3) !important;
+  border: 1px solid rgba(201,169,110,0.1) !important;
+  border-radius: 0 !important;
+  overflow: hidden;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.dest-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(201,169,110,0.45) !important;
+  box-shadow: 0 22px 50px rgba(0,0,0,0.4);
+}
+.dest-card .img-overflow { overflow: hidden; height: 240px; }
+.dest-card .card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.82) saturate(0.88);
+  transition: filter 0.4s, transform 0.4s;
+}
+.dest-card:hover .card-img-top {
+  filter: brightness(0.95) saturate(1.05);
+  transform: scale(1.06);
+}
+.dest-card .card-body {
+  background: var(--navy3) !important;
+  padding: 1.6rem;
+}
+.dest-card .card-badge {
+  font-size: 0.65rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.dest-card .card-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: var(--champagne);
+  margin-bottom: 0.6rem;
+}
+.dest-card .card-text {
+  font-size: 0.87rem;
+  color: var(--slate);
+  line-height: 1.75;
+}
+.dest-card .btn-voyage {
+  width: 100%;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.68rem;
+}
+
+/* ══════════════
+   TOURS / ACCORDION
+══════════════ */
+.agency-tours {
+  background: var(--navy);
+  padding: 6rem 0;
+}
+.accordion-item {
+  background: var(--navy3) !important;
+  border: 1px solid rgba(201,169,110,0.12) !important;
+  margin-bottom: 0.5rem;
+  border-radius: 0 !important;
+}
+.accordion-button {
+  background: var(--navy3) !important;
+  color: var(--champagne) !important;
+  font-family: 'Cormorant Garamond', serif !important;
+  font-size: 1.25rem !important;
+  letter-spacing: 0.02em;
+  padding: 1.3rem 1.6rem !important;
+  box-shadow: none !important;
+}
+.accordion-button::after {
+  filter: brightness(0) saturate(100%) invert(75%) sepia(30%) saturate(400%) hue-rotate(10deg) brightness(100%);
+}
+.accordion-button:not(.collapsed) {
+  color: var(--gold) !important;
+  border-bottom: 1px solid rgba(201,169,110,0.12) !important;
+}
+.accordion-body {
+  background: var(--navy3) !important;
+  color: var(--slate) !important;
+  font-size: 0.9rem;
+  line-height: 1.85;
+  padding: 1.5rem 1.6rem !important;
+}
+.tour-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(201,169,110,0.1);
+}
+.tour-meta span {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--champagne);
+}
+.tour-meta span i { color: var(--gold); margin-right: 0.4rem; }
+.view-details {
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201,169,110,0.35);
+  padding-bottom: 2px;
+  display: inline-block;
+  margin-top: 1rem;
+  transition: border-color 0.25s;
+}
+.view-details:hover { border-bottom-color: var(--gold); }
+
+/* ══════════════
+   CONTACT FORM
+══════════════ */
+.agency-contact {
+  background: var(--navy2);
+  padding: 6rem 0;
+}
+.form-label-v {
+  font-size: 0.67rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+.form-input-v {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(201,169,110,0.25);
+  border-radius: 0;
+  color: var(--champagne);
+  padding: 0.75rem 0;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.9rem;
+  width: 100%;
+  transition: border-color 0.3s;
+  outline: none;
+}
+.form-input-v::placeholder { color: var(--slate-dim); }
+.form-input-v:focus { border-bottom-color: var(--gold); }
+
+/* ══════════════
+   FOOTER
+══════════════ */
+.agency-footer {
+  background: #050810;
+  border-top: 1px solid rgba(201,169,110,0.15);
+  padding: 3rem 0 2rem;
+}
+.footer-brand-v {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem;
+  color: var(--gold);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+.footer-tagline-v {
+  font-size: 0.67rem;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+.social-icon-v {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px; height: 38px;
+  border: 1px solid rgba(201,169,110,0.25);
+  color: var(--slate);
+  font-size: 0.9rem;
+  margin: 0 0.25rem;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.social-icon-v:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.copyright-v {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: rgba(136,150,168,0.4);
+}
+
+/* ══════════════
+   RESPONSIVE
+══════════════ */
+@media (max-width: 768px) {
+  .tour-meta { gap: 1rem; }
+  .agency-hero h1 { font-size: clamp(2.5rem, 12vw, 5rem); }
+}
